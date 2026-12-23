@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Privacy Policy — TwinShift: Split Escape</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --card2: #0f172a;
+      --border: rgba(255, 255, 255, 0.11);
+      --text: #e2e8f0;
+      --heading: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #34d399;
+      --accent-soft: rgba(52, 211, 153, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      padding: 24px 14px 56px;
+      background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.14), var(--bg) 38%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.68;
+      font-size: 15px;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #ffffff 0%, #ffffff 50%, #111827 50%, #111827 100%);
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .head-text h1 {
+      margin: 0;
+      font-size: 26px;
+      line-height: 1.2;
+      color: var(--heading);
+      letter-spacing: -0.01em;
+    }
+    .head-meta {
+      margin: 6px 0 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+    .head-meta strong {
+      color: var(--accent);
+    }
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .summary-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 15px;
+    }
+    .summary-item b {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .summary-item span {
+      font-size: 13px;
+      color: var(--text);
+    }
+    main {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+    }
+    section {
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    section:first-child { padding-top: 0; }
+    section:last-child { border-bottom: none; padding-bottom: 0; }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--heading);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 25px;
+      height: 25px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12.5px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 10px 0;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px dotted rgba(52, 211, 153, 0.5);
+    }
+    a:hover { border-bottom-style: solid; }
+    .callout {
+      margin: 12px 0;
+      padding: 13px 15px;
+      border-radius: 13px;
+      background: var(--card2);
+      border-left: 3px solid var(--accent);
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 4px;
+      font-size: 13.5px;
+      overflow-x: auto;
+      display: block;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 11px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      vertical-align: top;
+    }
+    th {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--heading);
+      font-weight: 700;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+      margin-top: 20px;
+    }
+    @media (max-width: 520px) {
+      header, main { padding: 20px 16px; }
+      .head-text h1 { font-size: 22px; }
+    }
+    @media print {
+      body { background: #fff; color: #111; padding: 0; }
+      header, main, .summary-item { background: #fff; border-color: #ccc; box-shadow: none; }
+      h1, h2, th { color: #000; }
+      a { color: #047857; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden="true">
+        <svg width="38" height="38" viewBox="0 0 48 48" fill="none">
+          <path d="M9 15H33M33 15L26 9M33 15L26 21" stroke="#0f172a" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M39 33H15M15 33L22 27M15 33L22 39" stroke="#34d399" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="head-text">
+        <h1>Privacy Policy</h1>
+        <p class="head-meta">
+          App: <strong>TwinShift: Split Escape</strong> (<code>com.xerospark.twinshift</code>) &nbsp;•&nbsp;
+          Developer: <strong>XEROSPARK</strong><br />
+          Effective Date: <strong>December 23, 2026</strong> &nbsp;•&nbsp; Last Updated: <strong>December 23, 2026</strong>
+        </p>
+      </div>
+    </header>
+
+    <div class="summary-grid">
+      <div class="summary-item">
+        <b>No Private Tracking</b>
+        <span>XEROSPARK does not run custom tracking servers or sell your personal info.</span>
+      </div>
+      <div class="summary-item">
+        <b>On-Device Saves</b>
+        <span>Levels, stars, themes, avatars, and audio settings stay in local device storage.</span>
+      </div>
+      <div class="summary-item">
+        <b>Google SDKs</b>
+        <span>Ads, in-app purchases, and Play Games sync are handled securely by Google services.</span>
+      </div>
+      <div class="summary-item">
+        <b>Easy Deletion</b>
+        <span>Clear app storage, uninstall, or email us to remove any optional profile data.</span>
+      </div>
+    </div>
+
+    <main>
+      <section id="overview">
+        <h2><span class="num">1</span> Introduction</h2>
+        <p>
+          This Privacy Policy explains how <strong>XEROSPARK</strong> ("we," "us," or "our") handles
+          information when you install and play the mobile game <strong>TwinShift: Split Escape</strong>
+          (package name: <code>com.xerospark.twinshift</code>) on Android devices.
+        </p>
+        <p>
+          By using TwinShift: Split Escape, you agree to the practices described in this Privacy Policy.
+          If you have any questions, please reach out using the contact details in Section 10 below.
+        </p>
+      </section>
+
+      <section id="local-data">
+        <h2><span class="num">2</span> Information Stored on Your Device</h2>
+        <p>
+          We do <strong>not</strong> operate our own remote database to store your personal information.
+          Your gameplay progress and preferences are saved locally inside your device's private app storage
+          (WebView local storage), including:
+        </p>
+        <ul>
+          <li>Current level, star ratings, high score, win streaks, and achievement progress.</li>
+          <li>Selected language, display currency region, theme, arrow style, avatar, frame, and optional display name.</li>
+          <li>Audio preferences (music track, volume levels, mute state) and haptic feedback toggle.</li>
+          <li>Hearts balance, retry counts, and unlocked cosmetic items.</li>
+        </ul>
+        <p>
+          If you use the optional local/test profile sign-in inside the app, any email address or player tag
+          you type is stored strictly inside your device's private app storage and is <strong>not</strong> transmitted
+          to XEROSPARK servers.
+        </p>
+      </section>
+
+      <section id="third-party">
+        <h2><span class="num">3</span> Third-Party Services &amp; Data Collected by Google SDKs</h2>
+        <p>
+          To provide optional advertising, in-app purchases, cloud progress sync, and leaderboards on
+          Google Play, TwinShift: Split Escape integrates (or is configured to use) the following trusted
+          Google services. These services may automatically collect limited data directly from your device
+          in accordance with Google's own privacy policies:
+        </p>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Data Types Potentially Processed</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google AdMob</strong><br /><small>(Advertising)</small></td>
+              <td>Android Advertising ID (GAID), IP address (approximate location), device model &amp; OS version, ad views/interactions, crash logs &amp; performance diagnostics.</td>
+              <td>Serving rewarded video ads (e.g., extra hearts, hints), short interstitial breaks, frequency capping, and fraud prevention.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Play Billing</strong><br /><small>(In-App Purchases)</small></td>
+              <td>Purchase history, SKU/item tokens, order verification status. <em>(We never receive your card, UPI, or bank account numbers.)</em></td>
+              <td>Processing and verifying purchases of hearts, themes, arrow styles, and passes securely via Google Play.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Play Games Services</strong><br /><small>(Optional Sign-In)</small></td>
+              <td>Play Games Player ID, gamer tag, cloud save snapshot (level, score, unlocks), achievements, and leaderboard scores.</td>
+              <td>Allowing players who choose to sign in to back up progress across devices, earn achievements, and view rankings.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="callout">
+          <strong>Important Google &amp; AdMob Links:</strong>
+          <ul>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+            <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a></li>
+            <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">Google AdMob &amp; AdSense Privacy Information</a></li>
+          </ul>
+          <p style="margin-top:6px;">
+            You can reset or delete your Android Advertising ID and control ad personalization anytime on your
+            phone under <strong>Settings → Privacy → Ads</strong> (or <strong>Settings → Google → Ads</strong>).
+          </p>
+        </div>
+      </section>
+
+      <section id="permissions">
+        <h2><span class="num">4</span> App Permissions</h2>
+        <p>TwinShift: Split Escape requests only the minimal permissions required for core gameplay:</p>
+        <ul>
+          <li><strong>Internet (<code>INTERNET</code>):</strong> Needed for displaying Google AdMob ads, processing Google Play Billing purchases, and optional Google Play Games sync.</li>
+          <li><strong>Vibration (<code>VIBRATE</code>):</strong> Used strictly for optional tactile feedback on taps, wins, and wrong moves (can be turned off inside in-game Settings).</li>
+        </ul>
+        <p>
+          We do <strong>not</strong> request access to your camera, microphone, contacts, SMS, phone calls,
+          photos/files, Bluetooth, or precise GPS location.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2><span class="num">5</span> Data Security &amp; Encryption</h2>
+        <p>
+          All network communication conducted by integrated Google services (AdMob, Google Play Billing, and
+          Google Play Games Services) is encrypted in transit using industry-standard HTTPS/TLS protocols.
+          Local game data is stored inside Android's sandboxed app storage directory, protected by Android's
+          operating system security controls.
+        </p>
+        <p>
+          We do not sell, rent, or trade your personal information to any data brokers or third parties.
+        </p>
+      </section>
+
+      <section id="delete-data">
+        <h2><span class="num">6</span> Data Retention &amp; Account / Data Deletion</h2>
+        <p>
+          Local game progress remains on your device only for as long as the app is installed. You can delete
+          your data or remove any associated optional profile at any time using the methods below:
+        </p>
+        <ul>
+          <li>
+            <strong>Delete all local app data (Instant):</strong> Open your phone's
+            <strong>Settings → Apps → TwinShift Split Escape → Storage → Clear storage / Clear data</strong>,
+            or simply uninstall the app. This permanently erases all local saves, player tags, preferences, and unlocked progress.
+          </li>
+          <li>
+            <strong>Delete Google Play Games profile / cloud saves:</strong> Open the
+            <strong>Google Play Games app → Settings → Delete Play Games account &amp; data</strong>
+            to delete game cloud data linked to your Google account (or revoke TwinShift's access in your Google Account's
+            <em>Third-party apps &amp; services</em> settings).
+          </li>
+          <li>
+            <strong>Request deletion by email (even after uninstalling):</strong> Email us at
+            <a href="mailto:xerospark00@gmail.com?subject=TwinShift%20Data%20Deletion%20Request">xerospark00@gmail.com</a>
+            with the subject line <strong>"TwinShift Data Deletion Request"</strong> and include your approximate player tag or
+            Google Play Games email (if signed in). We will respond and confirm deletion of any developer-accessible
+            records within <strong>30 days</strong>.
+          </li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <h2><span class="num">7</span> Children's Privacy</h2>
+        <p>
+          TwinShift: Split Escape is intended for a general audience aged <strong>13 and older</strong>.
+          We do not knowingly collect personally identifiable information from children under 13 years of age.
+          If you are a parent or guardian and believe that your child has provided personal information to us
+          or through a linked service, please contact us at the email below so we can promptly help remove it.
+        </p>
+      </section>
+
+      <section id="rights">
+        <h2><span class="num">8</span> Your Privacy Rights</h2>
+        <p>
+          Depending on your country or region (including under India's Digital Personal Data Protection Act,
+          the EU/UK GDPR, and California's CCPA/CPRA), you may have the right to:
+        </p>
+        <ul>
+          <li>Know what personal data is collected, used, or shared.</li>
+          <li>Request deletion of your personal data or opt out of personalized advertising.</li>
+          <li>Withdraw optional consent at any time (for example, by signing out of Play Games or turning off ad personalization in Android settings).</li>
+        </ul>
+        <p>
+          Users in the European Economic Area (EEA), UK, or applicable regions may also see a Google User
+          Messaging Platform (UMP) consent prompt before personalized ads are shown once live ads are enabled.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2><span class="num">9</span> Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time as we add new features or update Google Play SDKs.
+          Any changes will be posted on this page with an updated <strong>"Last Updated"</strong> date.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2><span class="num">10</span> Contact Us</h2>
+        <p>
+          If you have any questions, feedback, privacy inquiries, or data deletion requests regarding
+          <strong>TwinShift: Split Escape</strong>, please contact us:
+        </p>
+        <div class="callout">
+          <strong>Developer:</strong> XEROSPARK<br />
+          <strong>App:</strong> TwinShift: Split Escape (<code>com.xerospark.twinshift</code>)<br />
+          <strong>Email:</strong> <a href="mailto:xerospark00@gmail.com">xerospark00@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 XEROSPARK. All rights reserved. — Privacy Policy for TwinShift: Split Escape.
+    </footer>
+  </div>
+</body>
+</html>
